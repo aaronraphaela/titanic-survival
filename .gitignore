@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local dataset (download separately from Kaggle)
+data/*.csv
+
+# Generated outputs
+outputs/*.csv
+outputs/*.png
+outputs/*.txt
+!outputs/.gitkeep
